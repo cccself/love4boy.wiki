@@ -1,1 +1,4 @@
-Welcome to the love4boy wiki!
+# 宅男的愛情攻略
+
+* [現代男女交往背後的基本邏輯](logic)
+
