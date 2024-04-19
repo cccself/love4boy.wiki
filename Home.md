@@ -2,7 +2,7 @@
 
 * [前言 -- 為何宅男交不到女朋友](why_no_girl)
 * [核心 -- 現代男女交往背後的基本邏輯](logic)
-    * [實驗 -- 2022 年搞笑諾貝爾經濟學獎得財富模擬](fortune_simulation)
+    * [實驗 -- 2022 年搞笑諾貝爾經濟學獎的財富模擬](fortune_simulation)
     * [實驗 -- 婚姻市場的的蒙地卡羅程式模擬](marriage_simulation)
     * [實驗 -- 約炮市場的的蒙地卡羅程式模擬](mate_simulation)
 
