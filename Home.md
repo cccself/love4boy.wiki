@@ -2,8 +2,8 @@
 
 * [前言 -- 為何宅男交不到女朋友](why_no_girl)
 * [核心 -- 現代男女交往背後的基本邏輯](logic)
-    * [模擬 -- 婚姻市場的的蒙地卡羅程式模擬實驗](marriage_simulation)
-    * [模擬 -- 約炮市場的的蒙地卡羅程式模擬實驗](mate_simulation)
+    * [實驗 -- 婚姻市場的的蒙地卡羅程式模擬](marriage_simulation)
+    * [實驗 -- 約炮市場的的蒙地卡羅程式模擬](mate_simulation)
 
 * [觀點 -- 如果不生小孩的話，應該結婚嗎？](nobaby_girl)
 
