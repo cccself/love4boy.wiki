@@ -1,6 +1,6 @@
 # 女性的迷思
 
-* [Facebook: 治愈少女 東亞男人](https://www.facebook.com/permalink.php?story_fbid=pfbid0ww7u1VmSCrn7EKw42iPJiCkJt7xSPM7nH3BeLiah2hm7E8m88Scf4Rk5VYE2c5vcl)
+轉載自 [Facebook: 治愈少女 東亞男人](https://www.facebook.com/permalink.php?story_fbid=pfbid0ww7u1VmSCrn7EKw42iPJiCkJt7xSPM7nH3BeLiah2hm7E8m88Scf4Rk5VYE2c5vcl)
 
 
 東亞男人有一個特點，看起來很強大，很內斂，遇事很沉穩，很冷靜，但這些都是假的，是經過自我壓抑，層層加工後，對世界的無聲反抗。
