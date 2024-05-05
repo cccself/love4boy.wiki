@@ -12,7 +12,7 @@ https://www.facebook.com/ccckmit/posts/pfbid02neVeyx9utqCiRd5fs2yvAaEhPwg4NE3UB3
 
 這就和職場要求新人要有工作經驗一樣
 
-沒有工作經驗 => 找不到工作 => 沒有工作經驗 => 找不到工作 =>  ...
+> 沒有工作經驗 => 找不到工作 => 沒有工作經驗 => 找不到工作 =>  ...
 
 然後這些母胎單身的男性，最容易被下列對象騙錢
 
