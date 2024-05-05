@@ -31,7 +31,7 @@ https://www.facebook.com/ccckmit/posts/pfbid02neVeyx9utqCiRd5fs2yvAaEhPwg4NE3UB3
 
 https://www.facebook.com/ccckmit/posts/pfbid0cxPdionyAp3ZPY3QnitZtqRkLYXZo57moSUZEdstDNsURbfSozrw5w9QhrdMPkkJl
 
-今天看到中國有個 21 歲遊戲玩家一直給女生錢，最後跳河自殺的例子
+今天看到 [中國有個 21 歲遊戲玩家一直給女生錢，最後跳河自殺的例子](https://www.facebook.com/imskyhur/posts/pfbid0Fd9dvnQDfxT8RRzbAiqMsNGFSe4HDSG5wXGGnxS4ZTUxqhdwy9BgEtPt4SAQnDYml)
 
 很多男生會感同身受
 
