@@ -17,8 +17,16 @@
 2. 小心女生只是在利用你 (像胖貓那樣)
 3. 小心交友APP (交友上高級餐廳、接受推銷購物)
 
-總結
+## 總結
 
 1. 強化對女生的吸引力
 2. 提高對女生的認識率
 3. 避開交友陷阱
+
+# 案例
+
+* [志祺七七整形前後](https://www.mirrormedia.mg/story/20231019edi010)
+
+![](https://v3-statics.mirrormedia.mg/images/e450774b-316f-4e1b-aff7-e3d2c7348ea4-w1600.webP)
+
+* [游柊柊=>男娘倉庫](https://www.facebook.com/groups/6906836466094158/posts/7210696225708179/?__cft__[0]=AZVh0NpW11CWmeUibHBlT-ftQ2_NVISKwUtLPEyfv7rbsT-eL92fBH3RKFiOex471DsU11NS5AN2vvE9WLwZ3yxO_FCrc1RfdTJDazKeTSfnwKea1w5vngR8Nr4VHYt8CDQghOYvtCqSU9oDgM4JfmHXph8pEPiJy99xsBv44Hgk4WYk30ksa-aJDU5EmTxHvIyW7iGk-kq1kWDp9C8qABzY9AkMimUAvEMgVIx6ayTGUMR_4hCShU6i8B2RQLr8-M6jXvIRovCcGstuoxAtleUn&__tn__=%2CO%2CP-y-R)
