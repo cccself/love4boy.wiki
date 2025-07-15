@@ -36,6 +36,6 @@
 ## 參考文獻
 
 * [25號宇宙：預言人類結局的實驗：老鼠烏托邦，未來已來……|自說自話的總裁](https://www.facebook.com/USBioMedFaculty/posts/pfbid0j5tyAxUFJy7pTbcphi74a4Yt1DjadcvyVhg9t7KKayuM6gSR1kzyrswr3ikHp939l)
-* https://ourworldindata.org/grapher/fertility-rate-vs-mean-years-of-schooling
+
 
 
