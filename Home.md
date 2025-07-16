@@ -5,8 +5,6 @@
     * [實驗 -- 2022 年搞笑諾貝爾經濟學獎的人生財富模擬](fortune_simulation)
     * [實驗 -- 婚姻市場的的蒙地卡羅程式模擬](marriage_simulation)
     * [實驗 -- 約炮市場的的蒙地卡羅程式模擬](mate_simulation)
-    * [實驗 -- 卡爾洪的 25 號老鼠世界實驗](mouse_experiment)
-    * [數據 -- 學歷愈高生育率愈低](education_fertle)
 
 * [觀點 -- 如果不生小孩的話，應該結婚嗎？](nobaby_girl)
 
@@ -28,5 +26,7 @@
 
 * [後記 -- 為何想寫這個主題](why)
 
-
+* [老鼠，不婚不生與南京小紅](future_sex)
+    * [實驗 -- 卡爾洪的 25 號老鼠世界實驗](mouse_experiment)
+    * [數據 -- 學歷愈高生育率愈低](education_fertle)
 
