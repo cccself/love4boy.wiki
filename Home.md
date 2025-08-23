@@ -3,6 +3,7 @@
 * [前言 -- 為何宅男交不到女朋友](why_no_girl)
     * [如何改變才能開始認識女生與交往](first)
 * [核心 -- 現代男女交往背後的基本邏輯](logic)
+    * [實驗 -- AI 模擬戀愛男女的對話（男生導師版）](ai_dialog_man)
     * [實驗 -- 2022 年搞笑諾貝爾經濟學獎的人生財富模擬](fortune_simulation)
     * [實驗 -- 婚姻市場的的蒙地卡羅程式模擬](marriage_simulation)
     * [實驗 -- 約炮市場的的蒙地卡羅程式模擬](mate_simulation)
