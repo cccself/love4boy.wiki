@@ -1,7 +1,5 @@
 # 實驗 -- AI 模擬戀愛男女的對話（男生如何回答版）
 
-* 實驗結果 -- https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221KqTuDvJXdNa5zN2k33DlASu0CVtUeSxK%22%5D,%22action%22:%22open%22,%22userId%22:%22111605452542833299008%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
-
 ## 提示詞
 
 模擬未婚男女對話，讓未婚男性學習如何與女生對話
@@ -12,6 +10,7 @@
 
 ## 結果
 
+* 實驗結果 -- https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221KqTuDvJXdNa5zN2k33DlASu0CVtUeSxK%22%5D,%22action%22:%22open%22,%22userId%22:%22111605452542833299008%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing
 
 ### ccc: 10 輪對話
 
